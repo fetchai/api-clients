@@ -38,6 +38,7 @@ from agentverse_client.storage.models.assets_list import AssetsList
 from agentverse_client.storage.models.delegation_list import DelegationList
 from agentverse_client.storage.models.delegation_response import DelegationResponse
 from agentverse_client.storage.models.http_validation_error import HTTPValidationError
+from agentverse_client.storage.models.internal_delegation_request import InternalDelegationRequest
 from agentverse_client.storage.models.location_inner import LocationInner
 from agentverse_client.storage.models.new_asset import NewAsset
 from agentverse_client.storage.models.new_permission import NewPermission
