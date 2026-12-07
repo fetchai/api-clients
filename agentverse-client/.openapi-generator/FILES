@@ -12,7 +12,6 @@ agentverse_client/storage/docs/AssetsList.md
 agentverse_client/storage/docs/DelegationList.md
 agentverse_client/storage/docs/DelegationResponse.md
 agentverse_client/storage/docs/HTTPValidationError.md
-agentverse_client/storage/docs/InternalDelegationRequest.md
 agentverse_client/storage/docs/LocationInner.md
 agentverse_client/storage/docs/NewAsset.md
 agentverse_client/storage/docs/NewPermission.md
@@ -31,7 +30,6 @@ agentverse_client/storage/models/assets_list.py
 agentverse_client/storage/models/delegation_list.py
 agentverse_client/storage/models/delegation_response.py
 agentverse_client/storage/models/http_validation_error.py
-agentverse_client/storage/models/internal_delegation_request.py
 agentverse_client/storage/models/location_inner.py
 agentverse_client/storage/models/new_asset.py
 agentverse_client/storage/models/new_permission.py
@@ -42,4 +40,3 @@ agentverse_client/storage/models/upload_asset_response.py
 agentverse_client/storage/models/validation_error.py
 agentverse_client/storage/rest.py
 agentverse_client/storage/test/__init__.py
-agentverse_client/storage/test/test_internal_delegation_request.py
